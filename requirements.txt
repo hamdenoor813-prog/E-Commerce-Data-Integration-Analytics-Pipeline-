@@ -1,0 +1,4 @@
+pandas==2.1.4
+requests==2.32.3
+pytest==8.3.4
+# Apache Airflow 2.10.5 is installed separately (see README.md, step 3)

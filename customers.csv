@@ -1,0 +1,72 @@
+customer_id,first_name,last_name,email,phone,city,country,signup_date
+12,Sara,Hamdy,sara.hamdy12@example.com,,Giza,EGYPT,2025-12-11
+,Ghost,User,ghost@example.com,01000000000,Cairo,Egypt,2025-05-05
+16,Jana,Khalil,,+20 105 258 9831,Ismailia,Egypt,2025-10-15
+22,Amr,Mostafa,amr.mostafa22@example.com,+20 106 925 6663,Alexandria,Egypt,2026-03-08
+51,mariam,KAMAL,mariam.kamal51@example.com,201044019018,Ismailia,Egypt,"Apr 09, 2026"
+44,Adel,Sobhy,adel.sobhy44@example.com,+20 100 442 2485,Cairo,Egypt,12/05/2025
+37,Hady,Samir,hady.samir37@example.com,+20 104 503 7849,Suez,Egypt,14/01/2026
+61,,Nobody,nobody@example.com,01100000000,Giza,Egypt,2025-06-06
+24,Khaled,Mahmoud,khaled.mahmoud24@example.com,+20 118 084 5850,,EG,2025-01-12
+32,Salma,Mahmoud,salma.mahmoud32@example.com,0101-744-3256,Port Said,Egypt,
+30,Walid,Hassan,walid.hassan30@example.com,0121-543-8299,Port Said,EGYPT,2025-09-12
+46,Omar,Kamal,omar.kamal46@example.com,+20 107 001 5945,Giza,EGYPT,2025-01-29
+34, ADEL ,Said,adel.said34@example.com,01247428435,Tanta,Egypt,2025-05-27
+9,Mariam,Mahmoud,,201131908452,Alexandria,Egypt,2025-01-06
+59,Mona,Ragab,mona.ragab59@example.com,201188983708,Port Said,Egypt,2025-12-27
+10, RANA ,Sobhy,rana.sobhy10@example.com,201198416229,Alexandria,EG,2025-11-10
+8,Nour,Amin,nour.amin8@example.com,01514751362,Cairo,United Arab Emirates,2026-04-06
+45,Nada,Fathy,nada.fathy45@example.com,201597804385,Alexandria,EGYPT,"Jul 10, 2026"
+55,Tarek,Gamal,tarek.gamal55@example.com,+20 114 385 4690,Suez,Egypt,2025-12-28
+43,Reem,Adel,reem.adel43@example.com,+20 152 855 6898,Alexandria,EG,2025-07-13
+48,Amr,Gamal,amr.gamal48@example.com,201513311592,Mansoura,Egypt,"Apr 28, 2025"
+58,Ziad,Gamal,ziad.gamal58@example.com,01037041214,Port Said,Egypt,"Jul 29, 2025"
+13,Mohamed,Nabil,MOHAMED.NABIL13@EXAMPLE.COM ,+20 110 807 3702,Alexandria,egypt,27/06/2026
+42, MARIAM ,Khalil,mariam.khalil42@example.com,+20 128 861 9307,Suez,Egypt,2025-09-04
+4, JANA ,Shawky,jana.shawky4@example.com,+20 156 846 9788,Cairo,Egypt,"Jan 26, 2025"
+6,Tarek,Hamdy,TAREK.HAMDY6@EXAMPLE.COM ,201563440029,Aswan,Saudi Arabia,"Apr 15, 2026"
+39,Dina,Ibrahim,dina.ibrahim39@example.com,0118-837-5555,,Egypt,2026-05-07
+22,Amr,Mostafa,amr.mostafa22@example.com,+20 106 925 6663,Alexandria,Egypt,2026-03-08
+23,Nada,Ragab,,0154-230-0487,Alexandria,Egypt,"Mar 04, 2026"
+28,Omar,Salem,omar.salem28@example.com,,Alexandria,Egypt,"Oct 30, 2025"
+1,Sara,Zaki,sara.zaki1@example.com,01039986987,Ismailia,Egypt,2026-08-24
+26, WALID ,Sobhy,walid.sobhy26@example.com,+20 123 262 7058,Giza,Egypt,2026-02-23
+41,Farah,Kamal,farah.kamal41@example.com,0127-918-8957,Alexandria,Egypt,2025-11-22
+35,Hassan,Salem,hassan.salem35@example.com,0150-856-5178,Aswan,Egypt,2026-06-14
+14,Nour,Salem,nour.salem14@example.com,201268616425,Luxor,Egypt,2025-06-28
+2,Laila,Said,laila.said2@example.com,01507536455,Aswan,Jordan,2026-01-21
+36,Ali,Khalil,ali.khalil36@example.com,,Aswan,Saudi Arabia,2026-05-03
+60,Mohamed,Hassan,mohamed.hassan60@example.com,0156-817-9223,Luxor,Egypt,2025-06-18
+11,Youssef,Salem,youssef.salem11@example.com,0101-610-5500,Port Said,egypt,
+37,hady,SAMIR,hady.samir37@example.com,+20 104 503 7849,Suez,Egypt,14/01/2026
+19,Laila,Said,laila.said19@example.com,+20 108 955 7990,Ismailia,Egypt,2026-02-18
+31,Adel,Mahmoud,,0154-941-5771,Port Said,Egypt,"Jul 23, 2026"
+27,Mariam,Adel,mariam.adel27@example.com,+20 111 083 9490,Suez,Egypt,2026-02-07
+40,Rana,Fathy,rana.fathy40@example.com,01075473548,Luxor,Egypt,"Feb 14, 2026"
+30,Walid,Hassan,walid.hassan30@example.com,0121-543-8299,Port Said,EGYPT,2025-09-12
+17,Karim,Ragab,karim.ragab17@example.com,01114162105,Suez,Egypt,2025-07-09
+45,Nada,Fathy,nada.fathy45@example.com,201597804385,Alexandria,EGYPT,"Jul 10, 2026"
+47,Dina,Nabil,dina.nabil47@example.com,0113-373-5286,Mansoura,Egypt,"Mar 10, 2026"
+51,Mariam,Kamal,mariam.kamal51@example.com,201044019018,Ismailia,Egypt,"Apr 09, 2026"
+50,Omar,Ragab,omar.ragab50@example.com,01157699085,Port Said,Jordan,2025-09-18
+56,Salma,Nabil,salma.nabil56@example.com,01082761166,Tanta,Egypt,06/01/2025
+18, KHALED ,Mahmoud,khaled.mahmoud18@example.com,01252441064,Giza,Jordan,2026-03-01
+25,Hana,Kamal,hana.kamal25@example.com,201165384535,Suez,Egypt,03/01/2026
+5,Tarek,Said,tarek.said5@example.com,,Suez,Egypt,15/09/2025
+52,Yara,Hamdy,yara.hamdy52@example.com,01025201612,Cairo,Saudi Arabia,02/07/2026
+14,Nour,Salem,nour.salem14@example.com,201268616425,Luxor,Egypt,2025-06-28
+21,Dina,Zaki,DINA.ZAKI21@EXAMPLE.COM ,+20 108 538 0129,Suez,Egypt,2025-05-06
+54,Hana,Shawky,hana.shawky54@example.com,+20 117 319 7967,Luxor,Egypt,27/06/2026
+15,Nour,Zaki,nour.zaki15@example.com,201571884133,,United Arab Emirates,2025-01-06
+7,Karim,Hamdy,karim.hamdy7@example.com,0158-768-0457,,EGYPT,"Apr 11, 2025"
+8,Nour,Amin,nour.amin8@example.com,01514751362,Cairo,United Arab Emirates,2026-04-06
+17,karim,RAGAB,karim.ragab17@example.com,01114162105,Suez,Egypt,2025-07-09
+29,Youssef,Hassan,YOUSSEF.HASSAN29@EXAMPLE.COM ,01565828025,Giza,Egypt,2026-07-07
+1,Sara,Zaki,sara.zaki1@example.com,01039986987,Ismailia,Egypt,2026-08-24
+49,Dina,Hassan,dina.hassan49@example.com,201144560787,Alexandria,Saudi Arabia,2025-10-07
+20,Nada,Said,nada.said20@example.com,,Giza,Egypt,2025-10-16
+38,Sara,Fathy,sara.fathy38@example.com,+20 123 739 2419,Giza,Egypt,2026-03-04
+57,Nour,Kamal,nour.kamal57@example.com,01251420381,Aswan,Egypt,"Apr 04, 2026"
+3,Mariam,Mostafa,,201272940557,Giza,Egypt,2026-03-09
+33,Nour,Nabil,nour.nabil33@example.com,+20 153 556 9632,Luxor,Egypt,2026-03-29
+53,Mona,Shawky,mona.shawky53@example.com,0105-247-3573,Luxor,EG,2026-02-14
