@@ -56,7 +56,9 @@ E-Commerce-Data-Integration-Analytics-Pipeline-/
 ├── data/input/                  sample input files (customers.csv, orders.json) and a saved copy of
 │                                the API answer (products_api_sample.json) for tests when the API is down
 ├── tests/test_pipeline.py       tests (T-01 ... T-14)
-├── docs/                        diagrams, pipeline documentation and Airflow screenshots
+├── docs/                        diagrams, pipeline documentation, project documents (PDF) and Airflow screenshots
+│   └── final/                   test plan and report, user manual, technical documentation,
+│                                final presentation and infographic
 ├── requirements.txt
 └── README.md
 ```
