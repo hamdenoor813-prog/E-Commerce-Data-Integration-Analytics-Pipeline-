@@ -43,7 +43,7 @@ The SQL is in the `sql/` folder.
 ## Folder structure
 
 ```
-ecommerce-data-pipeline/
+E-Commerce-Data-Integration-Analytics-Pipeline-/
 ├── dags/ecommerce_dag.py        the Airflow DAG
 ├── etl/                         the Python code of each step
 │   ├── config.py                paths, API address and logger
@@ -74,8 +74,8 @@ All commands run inside the Ubuntu terminal.
 1. Get the project:
 
    ```bash
-   git clone <repository-url>
-   cd ecommerce-data-pipeline
+   git clone https://github.com/hamdenoor813-prog/E-Commerce-Data-Integration-Analytics-Pipeline-.git
+   cd E-Commerce-Data-Integration-Analytics-Pipeline-
    ```
 
 2. Create a Python 3.11 environment (the tool `uv` installs Python 3.11 without `sudo`):
